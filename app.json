@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "VaultKey",
+    "slug": "vaultkey-password-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0A0E1A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vaultkey.app",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "VaultKey uses Face ID to quickly unlock your encrypted password vault."
+      }
+    },
+    "android": {
+      "package": "com.vaultkey.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0E1A"
+      },
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-local-authentication"
+    ]
+  }
+}
